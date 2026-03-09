@@ -24,6 +24,7 @@ function RowList() {
             <Row title="Top Rated" fetchUrl={requests.fetchTopRated} />
             <Row title="Action Movies" fetchUrl={requests.fetchActionMovies} />
              <Row title="TV Shows" fetchUrl={requests.fetchTrending} />
+             <Row title="Horrer Movies" fetchUrl={requests.fetchTopRated} />
         
         </div>
     );
